@@ -16,7 +16,7 @@ certifi==2026.11.20
     #   httpx
 click==8.5.1
     # via uvicorn
-fastapi==0.165.2
+fastapi==0.167.0
     # via schwinn-dashboard
 h11==0.16.0
     # via
@@ -28,7 +28,7 @@ httptools==0.9.0
     # via uvicorn
 httpx==0.29.0
     # via schwinn-dashboard
-idna==3.21
+idna==3.22
     # via
     #   anyio
     #   httpx
@@ -40,7 +40,7 @@ markupsafe==3.0.4
     # via
     #   jinja2
     #   werkzeug
-narwhals==2.30.0
+narwhals==2.31.0
     # via plotly
 numpy==2.5.5
     # via pandas
@@ -88,7 +88,7 @@ tzdata==2026.6
     #   python-dateutil
 uvicorn==0.56.0
     # via schwinn-dashboard
-uvloop==0.23.0 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
+uvloop==0.24.0 ; platform_python_implementation != 'PyPy' and sys_platform != 'cygwin' and sys_platform != 'win32'
     # via uvicorn
 watchfiles==1.3.0
     # via uvicorn
